@@ -69,3 +69,11 @@ draft: false         # true にすると公開されません
 1. このリポジトリを Cloudflare Pages につなぐ
 2. ビルドコマンド `npm run build`、出力先 `dist`
 3. 独自ドメインを設定し、`astro.config.mjs` の `SITE_URL` を書き換える
+
+## WordPress に投稿する
+
+```bash
+npm run export:wp
+```
+
+`wordpress/` フォルダに、WordPress のインポート用ファイル（`import.xml`）と、1本ずつ貼り付ける用のブロック形式のHTMLができます。手順は [`wordpress/README.md`](wordpress/README.md) を見てください。

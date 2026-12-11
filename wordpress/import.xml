@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>tenshoku-site export</title>
+  <link>https://example.com</link>
+  <description></description>
+  <language>ja</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://example.com</wp:base_site_url>
+  <wp:base_blog_url>https://example.com</wp:base_blog_url>
+  <wp:category><wp:term_id>1</wp:term_id><wp:category_nicename>%e5%b9%b4%e4%bb%a3%e5%88%a5%e3%81%ae%e8%bb%a2%e8%81%b7</wp:category_nicename><wp:category_parent></wp:category_parent><wp:cat_name><![CDATA[年代別の転職]]></wp:cat_name></wp:category>
+  <wp:category><wp:term_id>2</wp:term_id><wp:category_nicename>%e8%bb%a2%e8%81%b7%e3%81%ae%e5%9f%ba%e7%a4%8e%e7%9f%a5%e8%ad%98</wp:category_nicename><wp:category_parent></wp:category_parent><wp:cat_name><![CDATA[転職の基礎知識]]></wp:cat_name></wp:category>
+  <wp:tag><wp:term_id>100</wp:term_id><wp:tag_slug>30%e4%bb%a3</wp:tag_slug><wp:tag_name><![CDATA[30代]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:term_id>101</wp:term_id><wp:tag_slug>%e6%9c%aa%e7%b5%8c%e9%a8%93</wp:tag_slug><wp:tag_name><![CDATA[未経験]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:term_id>102</wp:term_id><wp:tag_slug>%e8%bb%a2%e8%81%b7%e3%82%a8%e3%83%bc%e3%82%b8%e3%82%a7%e3%83%b3%e3%83%88</wp:tag_slug><wp:tag_name><![CDATA[転職エージェント]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:term_id>103</wp:term_id><wp:tag_slug>%e9%81%b8%e3%81%b3%e6%96%b9</wp:tag_slug><wp:tag_name><![CDATA[選び方]]></wp:tag_name></wp:tag>
+  <item>
+    <title><![CDATA[30代で未経験の職種に転職できる？成功させる5つのコツ【体験談あり】]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <description></description>
+    <content:encoded><![CDATA[<!-- wp:html -->
+<p class="pr-notice"><span class="pr-notice__label">PR</span>本記事には広告（アフィリエイトリンク）が含まれます。リンクから申込みがあった場合、運営者が報酬を受け取ることがあります。<a href="/privacy/#ad">詳しくはこちら</a></p>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>「30代から未経験の仕事に挑戦したいけど、もう遅いのでは？」と不安に感じていませんか。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>結論から言うと、<strong>30代でも未経験の職種への転職は可能</strong>です。ただし、20代と同じやり方では難しく、準備の仕方にコツがあります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<aside class="box box--point"><p class="box__title">この記事でわかること</p><ul>
+<li>30代の未経験転職が「厳しい」と言われる理由</li>
+<li>未経験でも採用されやすい職種</li>
+<li>成功させるための5つのコツ</li>
+</ul></aside>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="30代の未経験転職が厳しいと言われる理由">30代の未経験転職が厳しいと言われる理由</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>（ここに理由を書きます。公的な統計を引用する場合は、出典へのリンクを必ず付けます）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="未経験でも採用されやすい職種">未経験でも採用されやすい職種</h2>
+<!-- /wp:heading -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>職種</th><th>理由</th><th>前職で活かせる経験</th></tr></thead><tbody><tr><td>営業</td><td>人柄やコミュニケーション力が重視される</td><td>接客・販売</td></tr><tr><td>ITエンジニア</td><td>人手不足で育成前提の求人がある</td><td>論理的に考える力</td></tr><tr><td>施工管理</td><td>資格取得を支援する会社が多い</td><td>スケジュール管理</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="成功させる5つのコツ">成功させる5つのコツ</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading" id="1-これまでの経験を活かせる形で言い換える">1. これまでの経験を「活かせる形」で言い換える</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>（本文）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading" id="2-転職エージェントを23社使う">2. 転職エージェントを2〜3社使う</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>未経験の転職は、求人票だけでは分からない「育成体制」や「未経験者の採用実績」を知ることが大切です。
+転職エージェントなら、こうした情報を担当者から聞けます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div class="aff-btn"><a href="https://px.a8.net/svt/ejp?a8mat=SAMPLE_A" rel="nofollow sponsored noopener" target="_blank" class="aff-btn__link">未経験OKの求人を相談する（無料）</a><img src="https://www12.a8.net/0.gif?a8mat=SAMPLE_A" width="1" height="1" alt="" loading="eager" class="aff-btn__pixel"><p class="aff-btn__note">登録は無料・1分程度</p></div>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<aside class="box box--warn"><p class="box__title">注意</p><p>エージェントの担当者と合わないと感じたら、担当の変更を頼むか、別のエージェントも並行して使いましょう。</p></aside>
+<!-- /wp:html -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading" id="35続き">3〜5.（続き）</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>（本文）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="まとめ">まとめ</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>30代の未経験転職は、準備次第で十分に成功できます。まずは転職エージェントに相談して、自分の経験がどの職種で活かせるかを確認してみましょう。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>おすすめの転職エージェントは、<a href="/ranking/">転職エージェントおすすめ比較</a>で詳しく紹介しています。</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+    <excerpt:encoded><![CDATA[30代から未経験の職種に転職するのは厳しいのか。採用されやすい職種と、成功させるためのコツを体験談とあわせて解説します。]]></excerpt:encoded>
+    <wp:post_id>1000</wp:post_id>
+    <wp:post_date>2026-12-11 00:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-11 00:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>30s-mikeiken</wp:post_name>
+    <wp:status>draft</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="%e5%b9%b4%e4%bb%a3%e5%88%a5%e3%81%ae%e8%bb%a2%e8%81%b7"><![CDATA[年代別の転職]]></category>
+    <category domain="post_tag" nicename="30%e4%bb%a3"><![CDATA[30代]]></category>
+    <category domain="post_tag" nicename="%e6%9c%aa%e7%b5%8c%e9%a8%93"><![CDATA[未経験]]></category>
+  </item>
+  <item>
+    <title><![CDATA[転職エージェントの選び方｜失敗しないための比較ポイント]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <description></description>
+    <content:encoded><![CDATA[<!-- wp:html -->
+<p class="pr-notice"><span class="pr-notice__label">PR</span>本記事には広告（アフィリエイトリンク）が含まれます。リンクから申込みがあった場合、運営者が報酬を受け取ることがあります。<a href="/privacy/#ad">詳しくはこちら</a></p>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>転職エージェントはたくさんあり、どれを選べばいいか迷いますよね。この記事では、選ぶときに見るべきポイントを解説します。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="総合型と特化型の違い">総合型と特化型の違い</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>総合型</strong>：いろいろな業界・職種の求人を扱う。求人の数が多い</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><strong>特化型</strong>：IT・看護・ハイクラスなど、分野を絞っている。専門知識のある担当者が多い</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>まず総合型に1社、自分の分野の特化型に1社登録するのがおすすめです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="主な転職サービスの比較">主な転職サービスの比較</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<div class="cmp"><table class="cmp__table"><thead><tr><th>サービス</th><th>種類</th><th>評価</th><th>おすすめの人</th><th>地域</th><th></th></tr></thead><tbody><tr><th scope="row">サンプルエージェントA</th><td>エージェント</td><td>★4.5</td><td>20代・30代・未経験可</td><td>全国</td><td><a href="https://px.a8.net/svt/ejp?a8mat=SAMPLE_A" rel="nofollow sponsored noopener" target="_blank" class="cmp__btn">公式サイト</a><img src="https://www12.a8.net/0.gif?a8mat=SAMPLE_A" width="1" height="1" alt="" class="cmp__pixel"></td></tr><tr><th scope="row">サンプル転職サイトB</th><td>転職サイト</td><td>★4.0</td><td>20代・30代・40代</td><td>全国</td><td><a href="https://px.a8.net/svt/ejp?a8mat=SAMPLE_B" rel="nofollow sponsored noopener" target="_blank" class="cmp__btn">公式サイト</a><img src="https://www12.a8.net/0.gif?a8mat=SAMPLE_B" width="1" height="1" alt="" class="cmp__pixel"></td></tr><tr><th scope="row">サンプルスカウトC</th><td>スカウト</td><td>★3.8</td><td>30代・40代・管理職</td><td>全国・海外</td><td><a href="https://px.a8.net/svt/ejp?a8mat=SAMPLE_C" rel="nofollow sponsored noopener" target="_blank" class="cmp__btn">公式サイト</a><img src="https://www12.a8.net/0.gif?a8mat=SAMPLE_C" width="1" height="1" alt="" class="cmp__pixel"></td></tr></tbody></table></div>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="muted">※ 評価は運営者が実際の利用・調査をもとに付けた独自のものです。</p>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="特におすすめのサービス">特におすすめのサービス</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<section class="agent"><header class="agent__head"><span class="agent__rank agent__rank--1">1位</span><h3 class="agent__name">サンプルエージェントA</h3><span class="agent__type">エージェント</span></header><p class="agent__catch">幅広い職種の求人を扱う総合型エージェント</p><p class="stars" aria-label="評価 5点中4.5点"><span class="stars__bar" style="--pct:90%" aria-hidden="true">★★★★★</span><span class="stars__num">4.5</span></p><table class="agent__table"><tbody><tr><th>おすすめの人</th><td>20代・30代・未経験可</td></tr><tr><th>求人数</th><td>公開求人 約00,000件（2026年12月 公式サイトより）</td></tr><tr><th>対応地域</th><td>全国</td></tr></tbody></table><div class="agent__pc"><div><p class="agent__pc-title agent__pc-title--good">良い点</p><ul><li>求人の数が多く比較しやすい</li><li>書類添削・面接対策がある</li></ul></div><div><p class="agent__pc-title agent__pc-title--bad">気になる点</p><ul><li>担当者によって対応の差がある</li></ul></div></div><div class="aff-btn"><a href="https://px.a8.net/svt/ejp?a8mat=SAMPLE_A" rel="nofollow sponsored noopener" target="_blank" class="aff-btn__link">サンプルエージェントAの公式サイトを見る</a><img src="https://www12.a8.net/0.gif?a8mat=SAMPLE_A" width="1" height="1" alt="" loading="eager" class="aff-btn__pixel"><p class="aff-btn__note">登録は無料・1分程度</p></div></section>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<section class="agent"><header class="agent__head"><span class="agent__rank agent__rank--2">2位</span><h3 class="agent__name">サンプルスカウトC</h3><span class="agent__type">スカウト</span></header><p class="agent__catch">経歴を登録すると企業から声がかかるスカウト型</p><p class="stars" aria-label="評価 5点中3.8点"><span class="stars__bar" style="--pct:76%" aria-hidden="true">★★★★★</span><span class="stars__num">3.8</span></p><table class="agent__table"><tbody><tr><th>おすすめの人</th><td>30代・40代・管理職</td></tr><tr><th>求人数</th><td>公開求人 約00,000件（2026年12月 公式サイトより）</td></tr><tr><th>対応地域</th><td>全国・海外</td></tr></tbody></table><div class="agent__pc"><div><p class="agent__pc-title agent__pc-title--good">良い点</p><ul><li>待っているだけで市場価値がわかる</li></ul></div><div><p class="agent__pc-title agent__pc-title--bad">気になる点</p><ul><li>経験が浅いとスカウトが少ない</li></ul></div></div><div class="aff-btn"><a href="https://px.a8.net/svt/ejp?a8mat=SAMPLE_C" rel="nofollow sponsored noopener" target="_blank" class="aff-btn__link">サンプルスカウトCの公式サイトを見る</a><img src="https://www12.a8.net/0.gif?a8mat=SAMPLE_C" width="1" height="1" alt="" loading="eager" class="aff-btn__pixel"><p class="aff-btn__note">登録は無料・1分程度</p></div></section>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="まとめ">まとめ</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>（本文）</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+    <excerpt:encoded><![CDATA[転職エージェントはどう選べばいいのか。総合型と特化型の違い、比較するときのポイント、上手な使い方をまとめました。]]></excerpt:encoded>
+    <wp:post_id>1001</wp:post_id>
+    <wp:post_date>2026-12-10 00:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-10 00:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>agent-erabikata</wp:post_name>
+    <wp:status>draft</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="%e8%bb%a2%e8%81%b7%e3%81%ae%e5%9f%ba%e7%a4%8e%e7%9f%a5%e8%ad%98"><![CDATA[転職の基礎知識]]></category>
+    <category domain="post_tag" nicename="%e8%bb%a2%e8%81%b7%e3%82%a8%e3%83%bc%e3%82%b8%e3%82%a7%e3%83%b3%e3%83%88"><![CDATA[転職エージェント]]></category>
+    <category domain="post_tag" nicename="%e9%81%b8%e3%81%b3%e6%96%b9"><![CDATA[選び方]]></category>
+  </item>
+  <item>
+    <title><![CDATA[転職エージェントおすすめ比較【2026年版】]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <description></description>
+    <content:encoded><![CDATA[<!-- wp:html -->
+<p class="pr-notice"><span class="pr-notice__label">PR</span>本記事には広告（アフィリエイトリンク）が含まれます。リンクから申込みがあった場合、運営者が報酬を受け取ることがあります。<a href="/privacy/#ad">詳しくはこちら</a></p>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>ここでは、運営者が実際に登録・面談して調べた転職サービスを比較します。 評価の基準は「求人の数」「サポートの手厚さ」「連絡の早さ」「向いている人の幅」です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">比較表</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<div class="cmp"><table class="cmp__table"><thead><tr><th>サービス</th><th>種類</th><th>評価</th><th>おすすめの人</th><th>地域</th><th></th></tr></thead><tbody><tr><th scope="row">サンプルエージェントA</th><td>エージェント</td><td>★4.5</td><td>20代・30代・未経験可</td><td>全国</td><td><a href="https://px.a8.net/svt/ejp?a8mat=SAMPLE_A" rel="nofollow sponsored noopener" target="_blank" class="cmp__btn">公式サイト</a><img src="https://www12.a8.net/0.gif?a8mat=SAMPLE_A" width="1" height="1" alt="" class="cmp__pixel"></td></tr><tr><th scope="row">サンプル転職サイトB</th><td>転職サイト</td><td>★4.0</td><td>20代・30代・40代</td><td>全国</td><td><a href="https://px.a8.net/svt/ejp?a8mat=SAMPLE_B" rel="nofollow sponsored noopener" target="_blank" class="cmp__btn">公式サイト</a><img src="https://www12.a8.net/0.gif?a8mat=SAMPLE_B" width="1" height="1" alt="" class="cmp__pixel"></td></tr><tr><th scope="row">サンプルスカウトC</th><td>スカウト</td><td>★3.8</td><td>30代・40代・管理職</td><td>全国・海外</td><td><a href="https://px.a8.net/svt/ejp?a8mat=SAMPLE_C" rel="nofollow sponsored noopener" target="_blank" class="cmp__btn">公式サイト</a><img src="https://www12.a8.net/0.gif?a8mat=SAMPLE_C" width="1" height="1" alt="" class="cmp__pixel"></td></tr></tbody></table></div>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="muted">※ 評価は運営者が実際の利用・調査をもとに付けた独自のものです。</p>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">おすすめランキング</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<section class="agent"><header class="agent__head"><span class="agent__rank agent__rank--1">1位</span><h3 class="agent__name">サンプルエージェントA</h3><span class="agent__type">エージェント</span></header><p class="agent__catch">幅広い職種の求人を扱う総合型エージェント</p><p class="stars" aria-label="評価 5点中4.5点"><span class="stars__bar" style="--pct:90%" aria-hidden="true">★★★★★</span><span class="stars__num">4.5</span></p><table class="agent__table"><tbody><tr><th>おすすめの人</th><td>20代・30代・未経験可</td></tr><tr><th>求人数</th><td>公開求人 約00,000件（2026年12月 公式サイトより）</td></tr><tr><th>対応地域</th><td>全国</td></tr></tbody></table><div class="agent__pc"><div><p class="agent__pc-title agent__pc-title--good">良い点</p><ul><li>求人の数が多く比較しやすい</li><li>書類添削・面接対策がある</li></ul></div><div><p class="agent__pc-title agent__pc-title--bad">気になる点</p><ul><li>担当者によって対応の差がある</li></ul></div></div><div class="aff-btn"><a href="https://px.a8.net/svt/ejp?a8mat=SAMPLE_A" rel="nofollow sponsored noopener" target="_blank" class="aff-btn__link">サンプルエージェントAの公式サイトを見る</a><img src="https://www12.a8.net/0.gif?a8mat=SAMPLE_A" width="1" height="1" alt="" loading="eager" class="aff-btn__pixel"><p class="aff-btn__note">登録は無料・1分程度</p></div></section>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<section class="agent"><header class="agent__head"><span class="agent__rank agent__rank--2">2位</span><h3 class="agent__name">サンプル転職サイトB</h3><span class="agent__type">転職サイト</span></header><p class="agent__catch">自分のペースで求人を探せる転職サイト</p><p class="stars" aria-label="評価 5点中4点"><span class="stars__bar" style="--pct:80%" aria-hidden="true">★★★★★</span><span class="stars__num">4.0</span></p><table class="agent__table"><tbody><tr><th>おすすめの人</th><td>20代・30代・40代</td></tr><tr><th>求人数</th><td>公開求人 約00,000件（2026年12月 公式サイトより）</td></tr><tr><th>対応地域</th><td>全国</td></tr></tbody></table><div class="agent__pc"><div><p class="agent__pc-title agent__pc-title--good">良い点</p><ul><li>気になる求人に自分で応募できる</li><li>エージェント機能も併用できる</li></ul></div><div><p class="agent__pc-title agent__pc-title--bad">気になる点</p><ul><li>求人が多く絞り込みに時間がかかる</li></ul></div></div><div class="aff-btn"><a href="https://px.a8.net/svt/ejp?a8mat=SAMPLE_B" rel="nofollow sponsored noopener" target="_blank" class="aff-btn__link">サンプル転職サイトBの公式サイトを見る</a><img src="https://www12.a8.net/0.gif?a8mat=SAMPLE_B" width="1" height="1" alt="" loading="eager" class="aff-btn__pixel"><p class="aff-btn__note">登録は無料・1分程度</p></div></section>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<section class="agent"><header class="agent__head"><span class="agent__rank agent__rank--3">3位</span><h3 class="agent__name">サンプルスカウトC</h3><span class="agent__type">スカウト</span></header><p class="agent__catch">経歴を登録すると企業から声がかかるスカウト型</p><p class="stars" aria-label="評価 5点中3.8点"><span class="stars__bar" style="--pct:76%" aria-hidden="true">★★★★★</span><span class="stars__num">3.8</span></p><table class="agent__table"><tbody><tr><th>おすすめの人</th><td>30代・40代・管理職</td></tr><tr><th>求人数</th><td>公開求人 約00,000件（2026年12月 公式サイトより）</td></tr><tr><th>対応地域</th><td>全国・海外</td></tr></tbody></table><div class="agent__pc"><div><p class="agent__pc-title agent__pc-title--good">良い点</p><ul><li>待っているだけで市場価値がわかる</li></ul></div><div><p class="agent__pc-title agent__pc-title--bad">気になる点</p><ul><li>経験が浅いとスカウトが少ない</li></ul></div></div><div class="aff-btn"><a href="https://px.a8.net/svt/ejp?a8mat=SAMPLE_C" rel="nofollow sponsored noopener" target="_blank" class="aff-btn__link">サンプルスカウトCの公式サイトを見る</a><img src="https://www12.a8.net/0.gif?a8mat=SAMPLE_C" width="1" height="1" alt="" loading="eager" class="aff-btn__pixel"><p class="aff-btn__note">登録は無料・1分程度</p></div></section>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">選び方のポイント</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>転職エージェントは2〜3社に登録して、担当者との相性で絞るのが基本です。</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>1002</wp:post_id>
+    <wp:post_date>2026-12-11 12:44:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-11 12:44:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>ranking</wp:post_name>
+    <wp:status>draft</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>page</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+  </item>
+  <item>
+    <title><![CDATA[運営者情報]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <description></description>
+    <content:encoded><![CDATA[<!-- wp:table -->
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><th>サイト名</th><td>転職ナビ（仮）</td></tr><tr><th>運営者</th><td>運営者名（仮）</td></tr><tr><th>お問い合わせ</th><td><a href="https://forms.gle/xxxxxxxx">お問い合わせフォーム</a></td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">運営者のプロフィール</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>（ここに運営者の経歴と、このサイトを作った理由を書いてください）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">このサイトの方針</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>紹介するサービスは、運営者が実際に利用・調査したうえで掲載します。</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>求人数などの数字には出典と調べた時点を書き、定期的に見直します。</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>広告を含むページには、その旨をページの先頭に表示します。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>1003</wp:post_id>
+    <wp:post_date>2026-12-11 12:44:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-11 12:44:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>about</wp:post_name>
+    <wp:status>draft</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>page</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+  </item>
+  <item>
+    <title><![CDATA[プライバシーポリシー・免責事項]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <description></description>
+    <content:encoded><![CDATA[<!-- wp:html -->
+<p class="muted">※ ひな形です。公開前に内容を確認し、自分のサイトに合わせて修正してください。</p>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="ad">広告の掲載について</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>当サイトは、株式会社ファンコミュニケーションズが運営するアフィリエイトプログラム「A8.net」をはじめとする広告サービスを利用しています。 当サイトのリンクから商品・サービスに申込みがあった場合、運営者が広告主から報酬を受け取ることがあります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>広告を含む記事には、記事の先頭に「PR」と表示しています。報酬の有無によって評価や順位を変えることはありません。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Cookie（クッキー）について</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>アフィリエイトプログラムでは、成果の計測のために Cookie を使用することがあります。 Cookie はブラウザの設定で無効にできます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">アクセス解析ツールについて</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>当サイトでは、アクセス状況を把握するためにアクセス解析ツール（例: Google アナリティクス）を使用する場合があります。 これらのツールは Cookie を使って個人を特定しない形で情報を集めます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">免責事項</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>当サイトの情報はできる限り正確に保つよう努めていますが、内容の正確さ・最新性を保証するものではありません。 求人の内容やサービスの条件は変わることがあるため、申込みの前に必ず各公式サイトで確認してください。 当サイトの情報を利用したことで生じた損害について、運営者は責任を負いかねます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">著作権</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>当サイトの文章・画像の無断転載を禁止します。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<p class="muted">制定日：2026年12月11日</p>
+<!-- /wp:html -->]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>1004</wp:post_id>
+    <wp:post_date>2026-12-11 12:44:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-11 12:44:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>privacy</wp:post_name>
+    <wp:status>draft</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>page</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+  </item>
+</channel>
+</rss>
