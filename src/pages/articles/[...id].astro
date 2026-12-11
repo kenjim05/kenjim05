@@ -1,0 +1,21 @@
+---
+import { getCollection, render } from 'astro:content';
+import ArticleLayout from '@/layouts/ArticleLayout.astro';
+import AffiliateButton from '@/components/AffiliateButton.astro';
+import AgentCard from '@/components/AgentCard.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import Point from '@/components/Point.astro';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('articles', ({ data }) => import.meta.env.DEV || !data.draft);
+  return posts.map((post) => ({ params: { id: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+// MDX記事の中では import なしでこれらの部品が使えます
+const components = { AffiliateButton, AgentCard, ComparisonTable, Point };
+---
+<ArticleLayout {...post.data}>
+  <Content components={components} />
+</ArticleLayout>

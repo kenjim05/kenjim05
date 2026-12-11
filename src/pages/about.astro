@@ -1,0 +1,30 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import { SITE } from '@/data/site';
+---
+<BaseLayout title="運営者情報" description={`${SITE.name}の運営者情報です。`}>
+  <div class="container container--narrow prose">
+    <Breadcrumb items={[{ label: '運営者情報' }]} />
+    <h1>運営者情報</h1>
+    <table>
+      <tbody>
+        <tr><th>サイト名</th><td>{SITE.name}</td></tr>
+        <tr><th>運営者</th><td>{SITE.author}</td></tr>
+        <tr><th>お問い合わせ</th><td><a href={SITE.contactUrl}>お問い合わせフォーム</a></td></tr>
+      </tbody>
+    </table>
+    <h2>運営者のプロフィール</h2>
+    <p>
+      <!-- TODO: ここに自分の転職経験・職歴・資格などを書きます。
+           転職はお金や人生に関わるジャンル（YMYL）なので、「誰が書いているか」が検索評価に大きく影響します。 -->
+      （ここに運営者の経歴と、このサイトを作った理由を書いてください）
+    </p>
+    <h2>このサイトの方針</h2>
+    <ul>
+      <li>紹介するサービスは、運営者が実際に利用・調査したうえで掲載します。</li>
+      <li>求人数などの数字には出典と調べた時点を書き、定期的に見直します。</li>
+      <li>広告を含むページには、その旨をページの先頭に表示します。</li>
+    </ul>
+  </div>
+</BaseLayout>

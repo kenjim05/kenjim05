@@ -1,0 +1,38 @@
+---
+/**
+ * A8.net の広告リンクボタン。
+ * 使い方（MDX記事内）:
+ *   <AffiliateButton id="sample-a" />
+ *   <AffiliateButton id="sample-a" label="無料で相談する" />
+ */
+import { getAgent } from '@/data/agents';
+
+interface Props {
+  id: string;
+  label?: string;
+  note?: string;
+}
+const { id, label, note = '登録は無料・1分程度' } = Astro.props;
+const agent = getAgent(id);
+const text = label ?? `${agent.name}の公式サイトを見る`;
+---
+<div class="aff-btn">
+  <a href={agent.affiliate.url} rel="nofollow sponsored noopener" target="_blank" class="aff-btn__link">
+    {text}
+  </a>
+  {agent.affiliate.pixel && (
+    <img src={agent.affiliate.pixel} width="1" height="1" alt="" loading="eager" class="aff-btn__pixel" />
+  )}
+  {note && <p class="aff-btn__note">{note}</p>}
+</div>
+<style>
+  .aff-btn { margin: 24px 0; text-align: center; }
+  .aff-btn__link {
+    display: inline-block; min-width: min(100%, 320px); padding: 14px 24px;
+    font-weight: 700; color: #fff; text-decoration: none; background: var(--c-accent);
+    border-radius: 999px; box-shadow: 0 3px 0 var(--c-accent-dark); transition: transform .1s, box-shadow .1s;
+  }
+  .aff-btn__link:hover { transform: translateY(2px); box-shadow: 0 1px 0 var(--c-accent-dark); }
+  .aff-btn__pixel { position: absolute; width: 1px; height: 1px; border: 0; }
+  .aff-btn__note { margin: 6px 0 0; font-size: 0.8rem; color: var(--c-muted); }
+</style>

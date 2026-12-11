@@ -1,0 +1,63 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PrNotice from '@/components/PrNotice.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import { SITE } from '@/data/site';
+
+const posts = (await getCollection('articles', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 6);
+
+// 悩み別の入口。記事を書いたら href を差し替えてください。
+const entrances = [
+  { label: '20代・第二新卒', href: '/articles/' },
+  { label: '30代・未経験に挑戦', href: '/articles/30s-mikeiken/' },
+  { label: '40代・50代', href: '/articles/' },
+  { label: '女性の転職', href: '/articles/' },
+  { label: 'ITエンジニア', href: '/articles/' },
+  { label: '仕事を辞めたい', href: '/articles/' },
+];
+---
+<BaseLayout>
+  <section class="hero">
+    <div class="container">
+      <h1 class="hero__title">{SITE.tagline}</h1>
+      <p class="hero__lead">{SITE.description}</p>
+      <a href="/ranking/" class="hero__cta">おすすめ転職エージェントを比較する</a>
+    </div>
+  </section>
+
+  <div class="container">
+    <PrNotice />
+
+    <h2 class="sec-title">悩み・状況から探す</h2>
+    <ul class="entrances">
+      {entrances.map((e) => <li><a href={e.href}>{e.label}</a></li>)}
+    </ul>
+
+    <h2 class="sec-title">転職エージェント比較表</h2>
+    <div class="prose"><ComparisonTable /></div>
+
+    <h2 class="sec-title">新着記事</h2>
+    <div class="card-grid">
+      {posts.map((p) => (
+        <article class="card">
+          <p class="muted">{p.data.category}</p>
+          <h3><a href={`/articles/${p.id}/`}>{p.data.title}</a></h3>
+          <p class="muted">{p.data.description}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</BaseLayout>
+<style>
+  .hero { margin-top: -24px; padding: 48px 0; color: #fff; background: linear-gradient(135deg, var(--c-primary-dark), var(--c-primary)); }
+  .hero__title { margin: 0 0 8px; font-size: clamp(1.5rem, 4vw, 2.2rem); line-height: 1.4; }
+  .hero__lead { margin: 0 0 24px; opacity: .9; }
+  .hero__cta { display: inline-block; padding: 12px 24px; font-weight: 700; color: var(--c-primary-dark); text-decoration: none; background: #fff; border-radius: 999px; }
+  .sec-title { margin: 40px 0 16px; font-size: 1.3rem; }
+  .entrances { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 8px; list-style: none; margin: 0; padding: 0; }
+  .entrances a { display: block; padding: 12px; text-align: center; font-weight: 700; text-decoration: none; border: 1px solid var(--c-border); border-radius: var(--radius); }
+  .entrances a:hover { border-color: var(--c-primary); background: #eff6ff; }
+</style>

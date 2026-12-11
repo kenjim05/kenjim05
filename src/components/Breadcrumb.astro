@@ -1,0 +1,26 @@
+---
+interface Props { items: { href?: string; label: string }[]; }
+const { items } = Astro.props;
+const all = [{ href: '/', label: 'ホーム' }, ...items];
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: all.map((it, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: it.label,
+    ...(it.href ? { item: new URL(it.href, Astro.site).href } : {}),
+  })),
+};
+---
+<nav aria-label="パンくずリスト" class="bc">
+  <ol>
+    {all.map((it) => <li>{it.href ? <a href={it.href}>{it.label}</a> : <span aria-current="page">{it.label}</span>}</li>)}
+  </ol>
+</nav>
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+<style>
+  .bc ol { display: flex; flex-wrap: wrap; list-style: none; margin: 0 0 16px; padding: 0; font-size: 0.8rem; color: var(--c-muted); }
+  .bc li + li::before { content: '›'; margin: 0 6px; }
+  .bc a { color: var(--c-muted); }
+</style>

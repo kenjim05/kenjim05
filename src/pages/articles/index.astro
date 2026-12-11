@@ -1,0 +1,23 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+
+const posts = (await getCollection('articles', ({ data }) => import.meta.env.DEV || !data.draft))
+  .sort((a, b) => (b.data.updatedDate ?? b.data.pubDate).valueOf() - (a.data.updatedDate ?? a.data.pubDate).valueOf());
+---
+<BaseLayout title="記事一覧" description="転職エージェントの選び方や、年代・職種別の転職ノウハウ記事の一覧です。">
+  <div class="container">
+    <Breadcrumb items={[{ label: '記事一覧' }]} />
+    <h1>記事一覧</h1>
+    <div class="card-grid">
+      {posts.map((p) => (
+        <article class="card">
+          <p class="muted">{p.data.category}</p>
+          <h3><a href={`/articles/${p.id}/`}>{p.data.title}</a></h3>
+          <p class="muted">{p.data.description}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</BaseLayout>

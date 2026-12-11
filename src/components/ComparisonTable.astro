@@ -1,0 +1,42 @@
+---
+/**
+ * 比較表。スマホでは横スクロールします。
+ *   <ComparisonTable />                       … 全件
+ *   <ComparisonTable ids={['sample-a','sample-c']} />
+ */
+import { agents as all } from '@/data/agents';
+interface Props { ids?: string[]; }
+const { ids } = Astro.props;
+const list = ids ? ids.map((id) => all.find((a) => a.id === id)!).filter(Boolean) : all;
+---
+<div class="cmp">
+  <table class="cmp__table">
+    <thead>
+      <tr><th>サービス</th><th>種類</th><th>評価</th><th>おすすめの人</th><th>地域</th><th></th></tr>
+    </thead>
+    <tbody>
+      {list.map((a) => (
+        <tr>
+          <th scope="row">{a.name}</th>
+          <td>{a.type}</td>
+          <td>★{a.rating.toFixed(1)}</td>
+          <td>{a.targets.join('・')}</td>
+          <td>{a.area}</td>
+          <td>
+            <a href={a.affiliate.url} rel="nofollow sponsored noopener" target="_blank" class="cmp__btn">公式サイト</a>
+            {a.affiliate.pixel && <img src={a.affiliate.pixel} width="1" height="1" alt="" class="cmp__pixel" />}
+          </td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+<p class="muted">※ 評価は運営者が実際の利用・調査をもとに付けた独自のものです。</p>
+<style>
+  .cmp { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.5em 0 0.5em; }
+  .cmp__table { min-width: 640px; margin: 0 !important; }
+  .cmp__table td { white-space: nowrap; }
+  .cmp__table th[scope='row'] { text-align: left; white-space: nowrap; background: #fff; }
+  .cmp__btn { display: inline-block; padding: 4px 12px; font-size: 0.85rem; font-weight: 700; color: #fff; text-decoration: none; white-space: nowrap; background: var(--c-accent); border-radius: 999px; }
+  .cmp__pixel { position: absolute; width: 1px; height: 1px; border: 0; }
+</style>

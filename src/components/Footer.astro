@@ -1,0 +1,23 @@
+---
+import { SITE } from '@/data/site';
+const year = new Date().getFullYear();
+---
+<footer class="footer">
+  <div class="container">
+    <ul class="footer__links">
+      <li><a href="/about/">運営者情報</a></li>
+      <li><a href="/privacy/">プライバシーポリシー・免責事項</a></li>
+      <li><a href="/privacy/#ad">広告の掲載について</a></li>
+    </ul>
+    <p class="footer__note">
+      当サイトはアフィリエイトプログラムを利用しており、紹介するサービスへの申込みによって運営者が報酬を受け取ることがあります。
+    </p>
+    <p class="footer__copy">&copy; {year} {SITE.name}</p>
+  </div>
+</footer>
+<style>
+  .footer { background: var(--c-bg-soft); padding: 32px 0; font-size: 0.85rem; color: var(--c-muted); }
+  .footer__links { display: flex; flex-wrap: wrap; gap: 8px 20px; list-style: none; margin: 0 0 12px; padding: 0; }
+  .footer__links a { color: var(--c-text); }
+  .footer__copy { margin: 0; }
+</style>

@@ -1,0 +1,14 @@
+---
+// ステマ規制（景品表示法・2023年10月施行）対応のPR表記。
+// 広告リンクを含むページの先頭（ユーザーがすぐ気づく位置）に表示します。
+---
+<p class="pr-notice">
+  <span class="pr-notice__label">PR</span>
+  本記事には広告（アフィリエイトリンク）が含まれます。リンクから申込みがあった場合、運営者が報酬を受け取ることがあります。
+  <a href="/privacy/#ad">詳しくはこちら</a>
+</p>
+<style>
+  .pr-notice { display: flex; gap: 8px; align-items: baseline; margin: 0 0 24px; padding: 8px 12px; font-size: 0.8rem; line-height: 1.6; color: var(--c-muted); background: var(--c-bg-soft); border-radius: var(--radius); }
+  .pr-notice a { white-space: nowrap; }
+  .pr-notice__label { flex-shrink: 0; padding: 0 6px; font-weight: 700; color: #fff; background: var(--c-muted); border-radius: 3px; }
+</style>

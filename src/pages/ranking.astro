@@ -1,0 +1,26 @@
+---
+import ArticleLayout from '@/layouts/ArticleLayout.astro';
+import AgentCard from '@/components/AgentCard.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import { agents } from '@/data/agents';
+
+const ranked = [...agents].sort((a, b) => b.rating - a.rating);
+---
+<ArticleLayout
+  title="転職エージェントおすすめ比較【2026年版】"
+  description="主要な転職エージェント・転職サイトを、求人の数・サポート内容・向いている人で比較しました。"
+  pubDate={new Date('2026-12-11')}
+  category="比較・ランキング"
+  breadcrumb={[{ label: 'おすすめ比較' }]}
+>
+  <p>
+    ここでは、運営者が実際に登録・面談して調べた転職サービスを比較します。
+    評価の基準は「求人の数」「サポートの手厚さ」「連絡の早さ」「向いている人の幅」です。
+  </p>
+  <h2>比較表</h2>
+  <ComparisonTable />
+  <h2>おすすめランキング</h2>
+  {ranked.map((a, i) => <AgentCard id={a.id} rank={i + 1} />)}
+  <h2>選び方のポイント</h2>
+  <p>転職エージェントは2〜3社に登録して、担当者との相性で絞るのが基本です。</p>
+</ArticleLayout>
