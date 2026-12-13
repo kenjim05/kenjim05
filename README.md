@@ -2,6 +2,8 @@
 
 A8.net のアフィリエイトを使った転職情報サイトのひな形です。[Astro](https://astro.build/) で作った静的サイトなので、サーバー代をかけずに Cloudflare Pages や GitHub Pages で公開できます。
 
+> マッチングアプリ比較サイトのひな形は [`matching/`](matching/README.md) フォルダにあります（このサイトとは別に動きます）。
+
 ## はじめかた
 
 ```bash

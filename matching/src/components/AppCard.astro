@@ -1,0 +1,56 @@
+---
+/**
+ * サービス紹介カード。ランキング・比較記事で使います。
+ *   <AppCard id="sample-a" rank={1} />
+ */
+import { getApp } from '@/data/apps';
+import AffiliateButton from './AffiliateButton.astro';
+import Stars from './Stars.astro';
+
+interface Props { id: string; rank?: number; }
+const { id, rank } = Astro.props;
+const a = getApp(id);
+---
+<section class="app">
+  <header class="app__head">
+    {rank && <span class={`app__rank app__rank--${rank}`}>{rank}位</span>}
+    <h3 class="app__name">{a.name}</h3>
+    <span class="app__type">{a.type}</span>
+    {a.purpose.map((p) => <span class="app__purpose">{p}</span>)}
+  </header>
+  <p class="app__catch">{a.catchcopy}</p>
+  <Stars rating={a.rating} />
+  <table class="app__table">
+    <tbody>
+      <tr><th>おすすめの人</th><td>{a.targets.join('・')}</td></tr>
+      <tr><th>料金（男性）</th><td>{a.price.male}</td></tr>
+      <tr><th>料金（女性）</th><td>{a.price.female}</td></tr>
+      <tr><th>会員数</th><td>{a.members}</td></tr>
+      <tr><th>安全対策</th><td>{a.safety.join('・')}</td></tr>
+    </tbody>
+  </table>
+  <div class="app__pc">
+    <div><p class="app__pc-title app__pc-title--good">良い点</p><ul>{a.pros.map((p) => <li>{p}</li>)}</ul></div>
+    <div><p class="app__pc-title app__pc-title--bad">気になる点</p><ul>{a.cons.map((c) => <li>{c}</li>)}</ul></div>
+  </div>
+  <AffiliateButton id={a.id} />
+</section>
+<style>
+  .app { margin: 32px 0; padding: 20px; border: 2px solid var(--c-border); border-radius: var(--radius); background: #fff; }
+  .app__head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .app__name { margin: 0 !important; padding: 0 !important; border: 0 !important; font-size: 1.25rem; }
+  .app__rank { padding: 2px 10px; font-weight: 700; color: #fff; background: var(--c-muted); border-radius: 4px; }
+  .app__rank--1 { background: #ca8a04; }
+  .app__rank--2 { background: #64748b; }
+  .app__rank--3 { background: #b45309; }
+  .app__type { font-size: 0.75rem; padding: 1px 8px; border: 1px solid var(--c-primary); color: var(--c-primary); border-radius: 999px; }
+  .app__purpose { font-size: 0.75rem; padding: 1px 8px; color: var(--c-primary-dark); background: #fce7f3; border-radius: 999px; }
+  .app__catch { margin: 8px 0 4px; font-weight: 700; }
+  .app__table { margin: 12px 0 !important; }
+  .app__table th { width: 30%; white-space: nowrap; }
+  .app__pc { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; font-size: 0.95rem; }
+  .app__pc ul { margin: 0; padding-left: 1.2em; }
+  .app__pc-title { margin: 0 0 4px; font-weight: 700; }
+  .app__pc-title--good { color: #15803d; }
+  .app__pc-title--bad { color: #b91c1c; }
+</style>

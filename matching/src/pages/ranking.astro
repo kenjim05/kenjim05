@@ -1,0 +1,31 @@
+---
+import ArticleLayout from '@/layouts/ArticleLayout.astro';
+import AppCard from '@/components/AppCard.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import { apps } from '@/data/apps';
+
+const ranked = [...apps].sort((a, b) => b.rating - a.rating);
+---
+<ArticleLayout
+  title="マッチングアプリおすすめ比較【2026年版】"
+  description="主要なマッチングアプリ・婚活サービスを、目的・料金・会員の年代・安全対策で比較しました。"
+  pubDate={new Date('2026-12-13')}
+  category="比較・ランキング"
+  breadcrumb={[{ label: 'おすすめ比較' }]}
+>
+  <p>
+    ここでは、運営者が実際に登録・利用して調べたマッチングアプリと婚活サービスを比較します。
+    評価の基準は「会員の多さ」「目的の合いやすさ（恋活・婚活）」「料金」「安全対策」です。
+  </p>
+  <h2>比較表</h2>
+  <ComparisonTable />
+  <h2>おすすめランキング</h2>
+  {ranked.map((a, i) => <AppCard id={a.id} rank={i + 1} />)}
+  <h2>選び方のポイント</h2>
+  <ul>
+    <li><strong>目的で選ぶ</strong>：気軽な恋人探しなら恋活向け、結婚が前提なら婚活向けのサービスを選びます。</li>
+    <li><strong>年代で選ぶ</strong>：サービスごとに多い年代が違います。自分と同じくらいの年代が多いところを選びます。</li>
+    <li><strong>安全対策で選ぶ</strong>：公的書類での年齢確認・監視体制・通報機能があるかを必ず確認します。</li>
+  </ul>
+  <p>最初は2つほどに登録して、使いやすい方に絞るのがおすすめです。安全に使うためのコツは<a href="/safety/">安全な使い方</a>にまとめています。</p>
+</ArticleLayout>
